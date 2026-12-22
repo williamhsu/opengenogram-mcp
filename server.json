@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.opengenogram/symbols",
+  "title": "OpenGenogram Symbols",
+  "description": "Look up 177 genogram symbols: meaning, how to draw each one, printable sheets and citations.",
+  "websiteUrl": "https://opengenogram.com/notation/mcp/",
+  "repository": { "url": "https://github.com/williamhsu/opengenogram-mcp", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://opengenogram.com/mcp" } ]
+}
