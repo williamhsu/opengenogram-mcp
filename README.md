@@ -1,5 +1,7 @@
 # OpenGenogram Symbols (MCP server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-opengenogram-mcp-75a707ef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-opengenogram-mcp-75a707ef)
+
 Look up genogram symbols from Claude, ChatGPT, Cursor or any other MCP client. A genogram is a family map that also shows health and relationships, used in therapy, social work, nursing and medicine.
 
 - Address: `https://opengenogram.com/mcp` (Streamable HTTP)
